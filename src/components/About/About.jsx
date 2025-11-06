@@ -1,6 +1,6 @@
 import React from "react";
 import { Typewriter } from "react-simple-typewriter";
-import Tilt from "react-parallax-tilt";
+// import Tilt from "react-parallax-tilt";
 import profileImage from "../../assets/profilePhoto2.png";
 
 export const About = () => {
@@ -64,23 +64,23 @@ export const About = () => {
         {/* right side  */}
 
         <div className="md:w-1/2 flex justify-center md:justify-end ">
-          <Tilt
+          <div
             className="relative aspect-square w-48 sm:w-64 md:w-[24rem] 
                border-4 border-purple-700 rounded-full overflow-hidden 
                drop-shadow-[0_10px_20px_rgba(130,69,236,0.5)]"
-            tiltMaxAngleX={25}
-            tiltMaxAngleY={25}
-            perspective={1000}
-            scale={1.05}
-            transitionSpeed={1000}
-            gyroscope={true}
+            // tiltMaxAngleX={25}
+            // tiltMaxAngleY={25}
+            // perspective={1000}
+            // scale={1.05}
+            // transitionSpeed={1000}
+            // gyroscope={true}
           >
             <img
               src={profileImage}
               alt="Neeraj Kumar"
               className="w-full h-full object-cover rounded-full"
             />
-          </Tilt>
+          </div>
         </div>
       </div>
     </section>

@@ -1,6 +1,6 @@
 import React from 'react'
 import {SkillsInfo} from '../../constants'
-import Tilt from 'react-parallax-tilt'
+// import Tilt from 'react-parallax-tilt'
 
 export const Skills = () => {
   return (
@@ -30,7 +30,7 @@ export const Skills = () => {
           </h3>
 
           {/* Skill Items - 3 per row on larger screens */}
-          <Tilt
+          <div
             key={category.title}
             tiltMaxAngleX={20}
             tiltMaxAngleY={20}
@@ -56,7 +56,7 @@ export const Skills = () => {
                 </div>
               ))}
             </div>
-          </Tilt>
+          </div>
         </div>
       ))}
     </div>

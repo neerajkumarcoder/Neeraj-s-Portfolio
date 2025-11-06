@@ -65,7 +65,7 @@ export const Footer = () => {
 
         {/* Copyright Text */}
         <p className="text-sm text-gray-400 mt-6">
-          © 2025 Tarun Kaushik. All rights reserved.
+          © 2025 Neeraj Kumar. All rights reserved.
         </p>
       </div>
     </footer>
